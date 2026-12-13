@@ -1,12 +1,12 @@
 [
   {
     "id": 1,
-    "prompt": "Use $ir-research-design-grader to review a single group research-design folder for my international relations quantitative methods course. Read the full submission, score it strictly as a research design rather than a finished paper, and write the required result folder with the review, dual-review difference table, and any arbitration record if needed.",
+    "prompt": "Use $ir-research-design-grader to review a single group research-design folder for my international relations quantitative methods course. Read the full submission, score it strictly as a research design rather than a finished paper, and write the required result folder with the review, three-pass difference record, and any arbitration record if needed.",
     "expected": "Should perform full-text design-stage evaluation, generate one dedicated result folder, preserve the undergraduate-friendly teacher style, and avoid over-penalizing missing finished-paper execution details."
   },
   {
     "id": 2,
-    "prompt": "Use $ir-research-design-grader to batch-review 8 group folders. Keep cross-group scoring fair, use independent subagent dual review for each group, trigger arbitration only for disputed items, and save each group's outputs in its own result folder plus maintain batch calibration.",
+    "prompt": "Use $ir-research-design-grader to batch-review 8 group folders. Keep cross-group scoring fair, use three independent subagent reviews for each group, trigger arbitration only for disputed items, and save each group's outputs in its own result folder plus maintain batch calibration.",
     "expected": "Should process groups one at a time, maintain mandatory batch calibration, keep each group's outputs isolated, and avoid context bloat or score drift across the batch."
   },
   {
