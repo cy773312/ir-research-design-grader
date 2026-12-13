@@ -1,0 +1,4 @@
+interface:
+  display_name: "IR Design Grader"
+  short_description: "依据统一质量检测表评阅国际关系研究设计并生成评分评语"
+  default_prompt: "Use $ir-research-design-grader to score and review this international relations research design folder."
