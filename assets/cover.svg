@@ -1,62 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="432" viewBox="0 0 1280 432" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="456" viewBox="0 0 1280 456" role="img" aria-labelledby="title desc">
   <title id="title">国际关系定量研究设计智能评阅</title>
-  <desc id="desc">国际关系定量方法课程。三路独立评阅，依据九类二十项量规逐项评分。</desc>
+  <desc id="desc">面向本科定量方法课程的智能评阅工具，按九类二十项量规开展三路独立评阅。</desc>
   <defs>
-    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0A1426"/>
-      <stop offset="1" stop-color="#162B40"/>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#FBF9F1"/>
+      <stop offset="1" stop-color="#F1F0E7"/>
     </linearGradient>
-    <linearGradient id="path" x1="760" y1="0" x2="1190" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61D8C5"/>
-      <stop offset="1" stop-color="#A4AAFF"/>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#203D36"/>
+      <stop offset="1" stop-color="#12332A"/>
     </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#3B677C" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#3B677C" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8BB0CA" stroke-opacity=".10"/>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#D2E0A6" opacity=".15"/>
     </pattern>
-    <clipPath id="frame"><rect width="1280" height="432" rx="25"/></clipPath>
+    <clipPath id="page"><rect x="1" y="1" width="1278" height="454" rx="28"/></clipPath>
+    <clipPath id="figure"><rect x="742" y="42" width="492" height="372" rx="18"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <path fill="url(#base)" d="M0 0h1280v432H0z"/>
-    <ellipse cx="1054" cy="201" rx="418" ry="326" fill="url(#halo)"/>
-    <path fill="url(#grid)" d="M712 0h568v432H712z"/>
-    <path d="M712 40v352M72 331h1136" stroke="#466175" stroke-opacity=".67"/>
+  <g clip-path="url(#page)">
+    <rect width="1280" height="456" fill="url(#paper)"/>
     <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
-      <path d="M74 67h37" stroke="#62DBCB" stroke-width="3" stroke-linecap="round"/>
-      <text x="124" y="72" fill="#9DDFDA" font-size="15" font-weight="bold" letter-spacing="2">国际关系研究方法（定量）</text>
-      <text x="70" y="163" fill="#F4F8FD" font-size="57" font-weight="bold" letter-spacing="1">国际关系定量</text>
-      <text x="70" y="231" fill="#F4F8FD" font-size="57" font-weight="bold" letter-spacing="1">研究设计智能评阅</text>
-      <text x="74" y="279" fill="#B1C5D7" font-size="21">从原文证据到判分，再到学生修订</text>
-      <g fill="#EAF4FF" font-size="26" font-weight="bold">
-        <text x="74" y="384">9</text><text x="326" y="384">20</text><text x="555" y="384">3</text>
+      <path d="M59 61h27" stroke="#657B4C" stroke-width="3" stroke-linecap="round"/>
+      <text x="100" y="68" fill="#435C48" font-size="19" letter-spacing="2" font-weight="600">国际关系研究方法（定量）</text>
+      <text x="55" y="150" fill="#142F26" font-size="61" font-weight="700" letter-spacing="1">国际关系定量</text>
+      <text x="55" y="226" fill="#142F26" font-size="61" font-weight="700" letter-spacing="1">研究设计智能评阅</text>
+      <text x="60" y="278" fill="#495D51" font-size="24">从提交稿的证据，到下一版的修改。</text>
+      <path d="M59 325h621m-420 25v58m200-58v58" stroke="#C9CDC0"/>
+      <g fill="#1B4033" font-size="39" font-weight="700" font-family="Georgia, serif">
+        <text x="60" y="385">9</text><text x="283" y="385">20</text><text x="484" y="385">3</text>
       </g>
-      <g fill="#B6CBDC" font-size="14" letter-spacing="1">
-        <text x="121" y="383">类评分维度</text>
-        <text x="371" y="383">项评价指标</text>
-        <text x="602" y="383">路独立评阅</text>
+      <g fill="#43594A" font-size="17">
+        <text x="91" y="383">类评价维度</text>
+        <text x="337" y="383">项评分指标</text>
+        <text x="516" y="383">路独立评阅</text>
       </g>
-      <g fill="#B6CBDC" font-size="13" letter-spacing="1.5">
-        <text x="760" y="98">三路独立评阅</text>
-        <text x="1208" text-anchor="end" y="278">逐项评分与依据</text>
+      <g clip-path="url(#figure)">
+        <rect x="742" y="42" width="492" height="372" fill="url(#panel)"/>
+        <rect x="742" y="42" width="492" height="372" fill="url(#dots)"/>
+        <path d="M777 105h422m-422 242h422" stroke="#A4B9A5" stroke-opacity=".33"/>
+        <text x="777" y="88" fill="#E0EAC3" font-size="17" font-weight="600" letter-spacing="2">评阅意见如何形成</text>
+        <g fill="none" stroke="#A7BBA7" stroke-width="1.7">
+          <path d="M865 167h47c41 0 46 62 87 62h42"/>
+          <path d="M865 229h176"/>
+          <path d="M865 291h47c41 0 46-62 87-62h42"/>
+        </g>
+        <g fill="#294D40" stroke="#739282" stroke-width="1">
+          <rect x="777" y="144" width="88" height="46" rx="7"/>
+          <rect x="777" y="206" width="88" height="46" rx="7"/>
+          <rect x="777" y="268" width="88" height="46" rx="7"/>
+        </g>
+        <g fill="#F4F6E9" font-size="17" text-anchor="middle">
+          <text x="821" y="173">第一评</text>
+          <text x="821" y="235">第二评</text>
+          <text x="821" y="297">第三评</text>
+        </g>
+        <circle cx="973" cy="229" r="5" fill="#D9E7AB"/>
+        <rect x="1041" y="169" width="158" height="120" rx="12" fill="#EBF0D7"/>
+        <path d="M1062 232h115m-115 19h87m-87 17h65" stroke="#9AAB81" stroke-width="2" stroke-linecap="round"/>
+        <text x="1061" y="207" fill="#1B4033" font-size="19" font-weight="700">逐项评阅稿</text>
+        <text x="777" y="382" fill="#D0DFD2" font-size="16">原文证据 · 分歧记录 · 教师复核</text>
       </g>
     </g>
-    <g fill="none" stroke="url(#path)" stroke-width="2">
-      <path d="M793 144h71c53 0 54 60 111 60h104"/>
-      <path d="M793 204h286"/>
-      <path d="M793 264h71c53 0 54-60 111-60h104"/>
-    </g>
-    <g fill="#13283A" stroke="#71DFCD" stroke-width="2">
-      <circle cx="779" cy="144" r="13"/>
-      <circle cx="779" cy="204" r="13"/>
-      <circle cx="779" cy="264" r="13"/>
-    </g>
-    <g fill="#86E5D6">
-      <circle cx="779" cy="144" r="3"/><circle cx="779" cy="204" r="3"/><circle cx="779" cy="264" r="3"/>
-    </g>
-    <rect x="1078" y="163" width="118" height="82" rx="12" fill="#192C47" stroke="#A4AAFF" stroke-width="1.6"/>
-    <path d="M1101 187h71m-71 17h57m-57 17h46" stroke="#C0C7FF" stroke-width="3" stroke-linecap="round"/>
   </g>
+  <rect x="1" y="1" width="1278" height="454" rx="28" fill="none" stroke="#D6DBD0" stroke-width="2"/>
 </svg>
